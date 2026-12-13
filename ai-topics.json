@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:35:03+08:00",
+  "generatedAt": "2026-12-13T08:13:33+08:00",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
   "weekly": [
@@ -321,7 +321,7 @@
       "doctor": "视情况",
       "duration": "可图文",
       "needDoc": "否",
-      "isToday": true,
+      "isToday": false,
       "isReview": false,
       "candidates": [
         {
@@ -383,7 +383,7 @@
       "doctor": "无",
       "duration": "居家",
       "needDoc": "否",
-      "isToday": false,
+      "isToday": true,
       "isReview": true,
       "candidates": []
     }
