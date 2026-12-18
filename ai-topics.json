@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:24:50+08:00",
+  "generatedAt": "2026-12-18T17:25:08+08:00",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
   "weekly": [
@@ -11,7 +11,7 @@
       "doctor": "常玦明",
       "duration": "1–1.5h",
       "needDoc": "是·周日约",
-      "isToday": true,
+      "isToday": false,
       "isReview": false,
       "candidates": [
         {
@@ -259,7 +259,7 @@
       "doctor": "无",
       "duration": "无需",
       "needDoc": "否",
-      "isToday": false,
+      "isToday": true,
       "isReview": false,
       "candidates": [
         {
