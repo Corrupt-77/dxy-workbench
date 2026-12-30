@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:07:35+08:00",
+  "generatedAt": "2026-12-30T10:31:23+08:00",
   "weekStart": "2026-12-28",
   "weekEnd": "2027-01-03",
   "weekly": [
@@ -75,7 +75,7 @@
       "doctor": "曹琳",
       "duration": "1–1.5h",
       "needDoc": "是·周一约",
-      "isToday": true,
+      "isToday": false,
       "isReview": false,
       "candidates": [
         {
@@ -137,7 +137,7 @@
       "doctor": "轮值医生",
       "duration": "1h",
       "needDoc": "是·周二约",
-      "isToday": false,
+      "isToday": true,
       "isReview": false,
       "candidates": [
         {
